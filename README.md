@@ -335,6 +335,7 @@ phone numbers.
 *Packages that help you with integrating LLMs in your applications easily
 * [django-llm](https://github.com/mikrl/django-llm) - An app for Django to aid development of large language model (LLM) workflows.
 * [django-ai-assistant](https://github.com/vintasoftware/django-ai-assistant) - Combine the power of LLMs with Django's productivity to build intelligent applications.
+* [django-llmstxt](https://github.com/Small-Voyage/django-llmstxt) - Serves llms.txt files, Markdown versions of pages and the llmstxt.org discovery links from a Django site.
 
 ## Migrations
 
