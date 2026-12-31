@@ -248,6 +248,7 @@ Twitter feed: [twitter.com/AwesomeDjango](https://twitter.com/AwesomeDjango)
 * [django-zeal](https://github.com/taobojlen/django-zeal/) - Catch all types of N+1 query before they hit prod, with a nice debugging experience
 * [sentry](https://github.com/getsentry/sentry) - A modern error logging and aggregation platform.
 * [django-web-profiler](https://github.com/MicroPyramid/django-web-profiler) - A django profiling tool which logs, stores debug toolbar statistics and also a set of URL's statistics using a management command.
+* [logbrew-django](https://github.com/LogBrewCo/sdk/tree/main/python/logbrew_django) - MIT-licensed Django SDK for error tracking, request tracing, 5xx view capture, and correlated logs with LogBrew.
 
 ## Email
 
